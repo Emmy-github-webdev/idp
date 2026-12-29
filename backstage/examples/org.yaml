@@ -7,13 +7,20 @@ metadata:
   annotations:
     github.com/user-id: MDQ6VXNlcjY4MTQ4MTU3
 spec:
-  memberOf: [guests]
+  memberOf: [development]
 ---
 # https://backstage.io/docs/features/software-catalog/descriptor-format#kind-group
 apiVersion: backstage.io/v1alpha1
 kind: Group
 metadata:
-  name: guests
+  name: development
+  description: Development team
 spec:
   type: team
+  profile:
+    displayName: Development
+    email: development@company.com
+    picture: https://avatars.githubusercontent.com/u/68148157?s=200&v=4
+  #parent: backstage
+  #parent: default-org
   children: []
