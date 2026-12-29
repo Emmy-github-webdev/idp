@@ -155,7 +155,7 @@ proxy:
 techdocs:
   builder: 'local' # Alternatives - 'external'
   generator:
-    runIn: 'docker' # Alternatives - 'local'
+    runIn: 'local' # Alternatives - 'local'
   publisher:
     type: 'local' # Alternatives - 'googleGcs' or 'awsS3'. Read documentation for using alternatives.
 
@@ -213,6 +213,11 @@ catalog:
       target: ../../examples/org.yaml
       rules:
         - allow: [User, Group]
+
+    # Python App component
+    # - type: url
+    #   target: https://github.com/Emmy-github-webdev/python-app/blob/main/backstage/catalog-info.yaml
+      
 
     ## Uncomment these lines to add more example data
     # - type: url

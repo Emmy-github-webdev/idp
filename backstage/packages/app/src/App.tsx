@@ -6,6 +6,12 @@ import { githubAuthApiRef } from '@backstage/core-plugin-api';
 import { SignInPageBlueprint } from '@backstage/plugin-app-react';
 import { SignInPage } from '@backstage/core-components';
 import { createFrontendModule } from '@backstage/frontend-plugin-api';
+import {
+  techDocsReportIssueAddonModule,
+  techDocsExpandableNavigationAddonModule,
+  techDocsTextSizeAddonModule,
+  techDocsLightBoxAddonModule,
+} from '@backstage/plugin-techdocs-module-addons-contrib/alpha';
 
 
 const signInPage = SignInPageBlueprint.make({
@@ -30,6 +36,10 @@ export default createApp({
     catalogPlugin,
     homeModule,
     navModule,
+    techDocsReportIssueAddonModule,
+    techDocsExpandableNavigationAddonModule,
+    techDocsTextSizeAddonModule,
+    techDocsLightBoxAddonModule,
     createFrontendModule({
       pluginId: 'app',
       extensions: [signInPage],
