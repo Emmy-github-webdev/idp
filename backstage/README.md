@@ -126,5 +126,3 @@ nav:
 ```
 7. Add backstage.io/techdocs-re: url:pthon-app-github-repo-url. ## To enable Techdocs in Backtage for the application
 8. Follow TechDocs getting started to update the Backstage backend and frontend.
-- Adding techDocs frontend plugin
-  - Install the @backstage/plugin-techdocs `yarn --cwd packages/app add @backstage/plugin-techdocs`
