@@ -161,3 +161,6 @@ My templated file {app-name}
 - Follow Backstage documentation on how to write Software template
 - Push the changes to GitHub repo
 5. Update the Backstage `app-config.yaml` to know where to fetch the template from
+
+## Docker
+docker run -it -p 7007:7007 --env-file .env backstage
