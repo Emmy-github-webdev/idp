@@ -213,6 +213,12 @@ catalog:
       target: ../../examples/org.yaml
       rules:
         - allow: [User, Group]
+  
+      # Python Application template
+    - type: url
+      target: https://github.com/Emmy-github-webdev/org-software-template/blob/main/python-service-template/template.yaml
+      rules:
+        - allow: [Template]
 
     # Python App component
     # - type: url
