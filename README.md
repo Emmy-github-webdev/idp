@@ -18,6 +18,8 @@ So that when that application is used, developers can start working on it direct
 - GitOps
 - Argo CD
 - Helm
+- Gateway API
+- Treafik
 
 ---
 ## Workflows
