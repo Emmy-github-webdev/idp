@@ -134,7 +134,7 @@ integrations:
     - host: github.com
       # This is a Personal Access Token or PAT from GitHub. You can find out how to generate this token, and more information
       # about setting up the GitHub integration here: https://backstage.io/docs/integrations/github/locations#configuration
-      token: ${REDACTED}
+      token: ${GITHUB_TOKEN}
     ### Example for how to add your GitHub Enterprise instance using the API:
     # - host: ghe.example.net
     #   apiBaseUrl: https://ghe.example.net/api/v3
@@ -169,8 +169,8 @@ auth:
   # to learn more about client id metadata documents
     github:
       development:
-        clientId: ${REDACTED}
-        clientSecret: ${REDACTED}
+        clientId: ${AUTH_GITHUB_CLIENT_ID}
+        clientSecret: ${AUTH_GITHUB_CLIENT_SECRET}
         signIn:
           resolvers:
             # Matches the immutable GitHub user ID with the Backstage user entity.
@@ -214,11 +214,11 @@ catalog:
       rules:
         - allow: [User, Group]
   
-      # Python Application template
-    - type: url
-      target: https://github.com/Emmy-github-webdev/org-software-template/blob/main/python-service-template/template.yaml
-      rules:
-        - allow: [Template]
+    #   # Python Application template
+    # - type: url
+    #   target: https://github.com/Emmy-github-webdev/org-software-template/blob/main/python-service-template/template.yaml
+    #   rules:
+    #     - allow: [Template]
 
     # Python App component
     # - type: url

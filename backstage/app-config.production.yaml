@@ -32,6 +32,15 @@ auth:
   providers:
     guest: {}
 
+    github:
+      development:
+        clientId: ${AUTH_GITHUB_CLIENT_ID}
+        clientSecret: ${AUTH_GITHUB_CLIENT_SECRET}
+        signIn:
+          resolvers:
+            # Matches the immutable GitHub user ID with the Backstage user entity.
+            # See https://backstage.io/docs/auth/github/provider#resolvers for more resolvers.
+            - resolver: userIdMatchingUserEntityAnnotation
 catalog:
   # Overrides the default list locations from app-config.yaml as these contain example data.
   # See https://backstage.io/docs/features/software-catalog/#adding-components-to-the-catalog for more details
@@ -53,3 +62,15 @@ catalog:
       target: ./examples/org.yaml
       rules:
         - allow: [User, Group]
+
+      # Python Application template 
+    - type: url
+      target: https://github.com/Emmy-github-webdev/org-software-template/blob/main/python-service-template/template.yaml
+      rules:
+        - allow: [Template]
+
+      # local-k8s-cluster template
+    - type: url
+      target: https://github.com/Emmy-github-webdev/org-software-template/blob/main/local-k8s-cluster/template.yaml
+      rules:
+        - allow: [Template]
